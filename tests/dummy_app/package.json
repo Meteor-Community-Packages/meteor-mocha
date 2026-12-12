@@ -21,9 +21,9 @@
     "test:app:playwright": "METEOR_PACKAGE_DIRS=../../:../../../ TEST_BROWSER_DRIVER=playwright meteor test --full-app --once --driver-package meteortesting:mocha"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.2",
+    "@babel/runtime": "^7.29.19",
     "chromedriver": "^147.0.0",
-    "meteor-node-stubs": "^1.2.27",
+    "meteor-node-stubs": "^1.2.32",
     "nightmare": "^3.0.2",
     "playwright": "^1.58.2",
     "puppeteer": "^24.40.0",
