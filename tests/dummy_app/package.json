@@ -22,11 +22,11 @@
   },
   "dependencies": {
     "@babel/runtime": "^7.29.2",
-    "chromedriver": "^147.0.0",
+    "chromedriver": "^147.0.4",
     "meteor-node-stubs": "^1.2.27",
     "nightmare": "^3.0.2",
     "playwright": "^1.58.2",
-    "puppeteer": "^24.40.0",
+    "puppeteer": "^26.1.0",
     "selenium-webdriver": "^4.41.0"
   }
 }
